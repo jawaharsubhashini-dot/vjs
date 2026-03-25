@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Birthday Surprise</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            background-color: black;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+        .page {
+            display: none;
+            height: 100vh;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+        .active {
+            display: flex;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 18px;
+            margin-top: 20px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+        }
+        p {
+            max-width: 800px;
+            font-size: 20px;
+            line-height: 1.6;
+        }
+        /* hide iframe */
+        #bgm {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Background Music via YouTube -->
+<iframe id="bgm" src="https://www.youtube.com/embed/zvD2kGBgDCc?start=24&autoplay=1&loop=1&playlist=zvD2kGBgDCc&mute=0" frameborder="0" allow="autoplay" allowfullscreen></iframe>
+
+<!-- Page 1 -->
+<div id="page1" class="page active">
+    <h1>Happiee Birthday Thangooo... 🤗</h1>
+    <button onclick="nextPage()">Next ➡️</button>
+</div>
+
+<!-- Page 2 -->
+<div id="page2" class="page">
+    <p>
+        Yaarukagavum unnoda mudiva vitu kudukadhaaa 💪✨<br>
+        Unaku edhu seri nu thonudho adha seiii 🌈🔥<br>
+        Eppomae na un kuda irupen ena aanalum seriii 🤝❤️<br>
+        Ana aal kadachiruchu nu ena engaiyadhu vitutu poiradhaa da 😢💔<br>
+        Ni epdi ennoda sad times la en kuda irukiyooo 🥺<br>
+        Adhae marrii naanu epomae un kuda irupen 💞<br>
+        Enava irundhalum en kita slu naa paathukaren 🫶<br>
+        Rendu paeru sendhu paathukalaammm 💑✨<br><br>
+        Love youhh thangooo 💖😘<br>
+        Once again happiieeee birthdayyy 🎂🎉🎈
+    </p>
+</div>
+
+<script>
+function nextPage() {
+    document.getElementById("page1").classList.remove("active");
+    document.getElementById("page2").classList.add("active");
+}
+</script>
+
+</body>
+</html>
